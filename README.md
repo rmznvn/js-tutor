@@ -1,6 +1,6 @@
 # JavaScript и React — практика фронтенд-задач
 
-В архиве **81 exercises from 26 releases** covering September 30 — November 27, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **November 27, 2026**.
+В архиве **85 exercises from 27 releases** covering September 30 — November 30, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **November 30, 2026**.
 
 ## Задачи
 
@@ -99,6 +99,10 @@
 | 2026-11-27 | Accessibility audit queue | [Javascript/task-51](Javascript/task-51/) | — |
 | 2026-11-27 | Kanban workflow transitions | — | [react/task-51](react/task-51/) |
 | 2026-11-27 | Exact shared-bill balances | — | [react/task-52](react/task-52/) |
+| 2026-11-30 | BigInt storage quota report | [Javascript/task-52](Javascript/task-52/) | — |
+| 2026-11-30 | Nested settings draft | [Javascript/task-53](Javascript/task-53/) | — |
+| 2026-11-30 | Recipe serving scaler | — | [react/task-53](react/task-53/) |
+| 2026-11-30 | Notification rule builder | — | [react/task-54](react/task-54/) |
 
 [Полный выпуск за 16 ноября: условия → подсказки → разбор → код](releases/2026-11-16.md). Добавлен 17 ноября взамен пропущенного выпуска.
 
@@ -111,6 +115,8 @@
 [Full November 25 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-11-25.md).
 
 [Full November 27 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-11-27.md).
+
+[Full November 30 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-11-30.md).
 
 ## Как пользоваться
 
