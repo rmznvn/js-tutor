@@ -1,6 +1,6 @@
 # JavaScript и React — практика фронтенд-задач
 
-В архиве **85 exercises from 27 releases** covering September 30 — November 30, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **November 30, 2026**.
+В архиве **89 exercises from 28 releases** covering September 30 — December 2, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 2, 2026**.
 
 ## Задачи
 
@@ -103,6 +103,10 @@
 | 2026-11-30 | Nested settings draft | [Javascript/task-53](Javascript/task-53/) | — |
 | 2026-11-30 | Recipe serving scaler | — | [react/task-53](react/task-53/) |
 | 2026-11-30 | Notification rule builder | — | [react/task-54](react/task-54/) |
+| 2026-12-02 | Audited support commands | [Javascript/task-54](Javascript/task-54/) | — |
+| 2026-12-02 | Attendee Set reconciliation | [Javascript/task-55](Javascript/task-55/) | — |
+| 2026-12-02 | Prerequisite learning path | — | [react/task-55](react/task-55/) |
+| 2026-12-02 | Passenger baggage form | — | [react/task-56](react/task-56/) |
 
 [Полный выпуск за 16 ноября: условия → подсказки → разбор → код](releases/2026-11-16.md). Добавлен 17 ноября взамен пропущенного выпуска.
 
@@ -117,6 +121,8 @@
 [Full November 27 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-11-27.md).
 
 [Full November 30 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-11-30.md).
+
+[Full December 2 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-02.md).
 
 ## Как пользоваться
 
