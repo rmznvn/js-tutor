@@ -1,0 +1,7 @@
+:root { font-family: system-ui, sans-serif; color: #172033; background: #f5f7fb; }
+body { margin: 0; }
+main { max-width: 640px; margin: 3rem auto; padding: 2rem; background: white; border-radius: 1rem; }
+fieldset { margin: 1rem 0; border: 1px solid #ccd3df; }
+fieldset label { margin-right: 1rem; }
+button, input { font: inherit; }
+button { padding: .6rem 1rem; }

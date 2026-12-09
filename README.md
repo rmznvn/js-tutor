@@ -1,6 +1,6 @@
 # JavaScript и React — практика фронтенд-задач
 
-В архиве **97 exercises from 30 releases** covering September 30 — December 7, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 7, 2026**.
+В архиве **101 exercises from 31 releases** covering September 30 — December 9, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 9, 2026**.
 
 ## Задачи
 
@@ -115,6 +115,10 @@
 | 2026-12-07 | Immutable survey question editor | [Javascript/task-59](Javascript/task-59/) | — |
 | 2026-12-07 | Validated poll builder | — | [react/task-59](react/task-59/) |
 | 2026-12-07 | Stock adjustment table | — | [react/task-60](react/task-60/) |
+| 2026-12-09 | Listing moderation rule engine | [Javascript/task-60](Javascript/task-60/) | — |
+| 2026-12-09 | Shipment history analyzer | [Javascript/task-61](Javascript/task-61/) | — |
+| 2026-12-09 | Product variant selector | — | [react/task-61](react/task-61/) |
+| 2026-12-09 | Feature priority voting board | — | [react/task-62](react/task-62/) |
 
 [Полный выпуск за 16 ноября: условия → подсказки → разбор → код](releases/2026-11-16.md). Добавлен 17 ноября взамен пропущенного выпуска.
 
@@ -135,6 +139,8 @@
 [Full December 4 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-04.md).
 
 [Full December 7 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-07.md).
+
+[Full December 9 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-09.md).
 
 ## Как пользоваться
 

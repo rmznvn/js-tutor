@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shipment history analyzer</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+      select { font: inherit; padding: .5rem; }
+      li[data-error="true"] { color: #b42318; }
+    </style>
+  </head>
+  <body>
+    <h1>Shipment recovery dashboard</h1>
+    <label for="shipment">Shipment</label>
+    <select id="shipment"></select>
+    <section id="summary" aria-live="polite"></section>
+    <ol id="timeline"></ol>
+    <script src="script.js"></script>
+  </body>
+</html>

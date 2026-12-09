@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Listing moderation rule engine</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+      label, select, button { font: inherit; }
+      select, button { padding: .5rem; margin-right: .5rem; }
+      .approved { color: #087a37; }
+      .rejected { color: #b42318; }
+    </style>
+  </head>
+  <body>
+    <h1>Marketplace moderation</h1>
+    <label for="listing">Listing</label>
+    <select id="listing"></select>
+    <button id="check" type="button">Check listing</button>
+    <div id="result" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
