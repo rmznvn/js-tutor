@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Office incident timeline</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+      select { font: inherit; padding: .5rem; }
+      li { margin-block: .75rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Incident timeline by office</h1>
+    <label for="office">Display times for</label>
+    <select id="office"></select>
+    <ul id="incidents" aria-live="polite"></ul>
+    <script src="script.js"></script>
+  </body>
+</html>
