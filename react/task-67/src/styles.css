@@ -1,0 +1,9 @@
+:root { font-family: system-ui, sans-serif; color: #172033; background: #f5f7fb; }
+body { margin: 0; }
+main { max-width: 760px; margin: 3rem auto; padding: 2rem; background: white; border-radius: 1rem; }
+section { border-top: 1px solid #d5d9e2; padding-block: 1rem; }
+input, button { font: inherit; padding: .5rem; }
+.error { color: #b42318; }
+.chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips li { background: #eef1f6; border-radius: 999px; padding: .35rem .5rem .35rem .75rem; }
+.chips button { margin-left: .5rem; padding: .2rem .4rem; }

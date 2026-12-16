@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API profile sanitizer</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+      .columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+      pre { white-space: pre-wrap; background: #f3f5f8; padding: 1rem; border-radius: .75rem; }
+    </style>
+  </head>
+  <body>
+    <h1>API profile sanitizer</h1>
+    <label for="profile">Profile</label>
+    <select id="profile"></select>
+    <div class="columns">
+      <section><h2>Original</h2><pre id="original"></pre></section>
+      <section><h2>Sanitized copy</h2><pre id="sanitized"></pre></section>
+    </div>
+    <p id="reference-check"></p>
+    <script src="script.js"></script>
+  </body>
+</html>
