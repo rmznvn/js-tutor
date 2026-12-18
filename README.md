@@ -1,6 +1,6 @@
 # JavaScript и React — практика фронтенд-задач
 
-В архиве **113 exercises from 34 releases** covering September 30 — December 16, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 16, 2026**.
+В архиве **117 exercises from 35 releases** covering September 30 — December 18, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 18, 2026**.
 
 ## Задачи
 
@@ -131,6 +131,10 @@
 | 2026-12-16 | Applicant pipeline grouping report | [Javascript/task-67](Javascript/task-67/) | — |
 | 2026-12-16 | Reusable email recipient chip editor | — | [react/task-67](react/task-67/) |
 | 2026-12-16 | Flashcard session with key-based reset | — | [react/task-68](react/task-68/) |
+| 2026-12-18 | Multi-brand notification formatter | [Javascript/task-68](Javascript/task-68/) | — |
+| 2026-12-18 | Cloud storage inventory report | [Javascript/task-69](Javascript/task-69/) | — |
+| 2026-12-18 | Composable deployment readiness panel | — | [react/task-69](react/task-69/) |
+| 2026-12-18 | Inline project estimate editor | — | [react/task-70](react/task-70/) |
 
 [Полный выпуск за 16 ноября: условия → подсказки → разбор → код](releases/2026-11-16.md). Добавлен 17 ноября взамен пропущенного выпуска.
 
@@ -159,6 +163,7 @@
 [Full December 14 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-14.md).
 
 [Full December 16 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-16.md).
+[Full December 18 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-18.md).
 
 ## Как пользоваться
 

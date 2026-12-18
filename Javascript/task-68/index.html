@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Brand notice formatter</title></head>
+  <body>
+    <h1>Multi-brand notification formatter</h1>
+    <form id="notice-form">
+      <label>Brand <select id="brand"><option value="northstar">Northstar</option><option value="orbit">Orbit</option></select></label>
+      <label>Title <input id="title" required /></label>
+      <label>Priority <select id="priority"><option value="normal">Normal</option><option value="urgent">Urgent</option></select></label>
+      <button>Format notice</button>
+    </form>
+    <p id="error" role="alert"></p><ul id="notices"></ul>
+    <script src="script.js"></script>
+  </body>
+</html>
