@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Campaign counter</title></head>
+  <body>
+    <h1>High-volume campaign counter</h1>
+    <form id="counter-form">
+      <label>Channel <select id="channel"><option value="search">Search</option><option value="social">Social</option><option value="email">Email</option></select></label>
+      <label>New impressions <input id="amount" inputmode="numeric" placeholder="e.g. 9007199254740993" required /></label>
+      <button>Add impressions</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <p id="total"></p>
+    <ul id="channels"></ul>
+    <script src="script.js"></script>
+  </body>
+</html>
