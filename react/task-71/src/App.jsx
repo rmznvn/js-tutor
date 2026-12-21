@@ -8,9 +8,11 @@ const initialMembers = [
 const emptyForm = { name: "", email: "", role: "Viewer" };
 
 function InviteModal({ members, onInvite, onClose }) {
+  // The modal owns the temporary draft because it is discarded on close.
   const [form, setForm] = useState(emptyForm);
   const [submitted, setSubmitted] = useState(false);
 
+  // Normalize once so validation and duplicate detection use the same value.
   const normalizedEmail = form.email.trim().toLowerCase();
   const nameError = submitted && !form.name.trim() ? "Name is required." : "";
   const emailError = submitted && !/^\S+@\S+\.\S+$/.test(normalizedEmail)
@@ -22,6 +24,7 @@ function InviteModal({ members, onInvite, onClose }) {
 
   function updateField(event) {
     const { name, value } = event.target;
+    // The input name chooses which property to replace in the new draft object.
     setForm(current => ({ ...current, [name]: value }));
   }
 
@@ -36,6 +39,7 @@ function InviteModal({ members, onInvite, onClose }) {
 
     if (!isValid) return;
 
+    // Send normalized committed data upward only after every rule passes.
     onInvite({
       name: form.name.trim(),
       email: normalizedEmail,
@@ -67,11 +71,14 @@ function InviteModal({ members, onInvite, onClose }) {
 }
 
 export default function App() {
+  // App owns committed members and the modal's visibility.
   const [members, setMembers] = useState(initialMembers);
   const [isInviteOpen, setIsInviteOpen] = useState(false);
 
   function handleInvite(member) {
+    // Append a new object without mutating the existing members array.
     setMembers(current => [...current, { ...member, id: crypto.randomUUID() }]);
+    // Closing unmounts the modal and clears its local draft state.
     setIsInviteOpen(false);
   }
 

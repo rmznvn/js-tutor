@@ -14,24 +14,30 @@ const exhibits = [
 const pageSize = 3;
 
 export default function App() {
+  // Store only user choices. Filtered and paginated results are derived below.
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [page, setPage] = useState(1);
   const [favoriteIds, setFavoriteIds] = useState([]);
 
   const normalizedQuery = query.trim().toLowerCase();
+  // Derive matching records from source data on every render.
   const filtered = exhibits.filter(exhibit => {
     const matchesQuery = exhibit.title.toLowerCase().includes(normalizedQuery);
     const matchesCategory = category === "all" || exhibit.category === category;
     return matchesQuery && matchesCategory;
   });
 
+  // Keep at least one logical page so navigation labels remain meaningful.
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+  // Clamp defensively in case the current page exceeds the new result range.
   const safePage = Math.min(page, pageCount);
+  // slice returns only the records for the current page without mutating data.
   const visible = filtered.slice((safePage - 1) * pageSize, safePage * pageSize);
 
   function updateQuery(event) {
     setQuery(event.target.value);
+    // A changed filter starts navigation from the first result page.
     setPage(1);
   }
 
@@ -41,6 +47,7 @@ export default function App() {
   }
 
   function toggleFavorite(id) {
+    // Functional update reads the latest IDs and returns a new array.
     setFavoriteIds(current =>
       current.includes(id) ? current.filter(itemId => itemId !== id) : [...current, id],
     );
