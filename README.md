@@ -1,6 +1,6 @@
 # JavaScript и React — практика фронтенд-задач
 
-В архиве **121 exercises from 36 releases** covering September 30 — December 21, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 21, 2026**.
+В архиве **125 exercises from 37 releases** covering September 30 — December 23, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 23, 2026**.
 
 ## Задачи
 
@@ -139,6 +139,10 @@
 | 2026-12-21 | Conference session matcher | [Javascript/task-71](Javascript/task-71/) | — |
 | 2026-12-21 | Team invitation modal | — | [react/task-71](react/task-71/) |
 | 2026-12-21 | Museum collection explorer | — | [react/task-72](react/task-72/) |
+| 2026-12-23 | Equipment reservation deadlines | [Javascript/task-72](Javascript/task-72/) | — |
+| 2026-12-23 | Shipment status preview | [Javascript/task-73](Javascript/task-73/) | — |
+| 2026-12-23 | Meeting agenda editor | — | [react/task-73](react/task-73/) |
+| 2026-12-23 | Laptop comparison shortlist | — | [react/task-74](react/task-74/) |
 
 [Полный выпуск за 16 ноября: условия → подсказки → разбор → код](releases/2026-11-16.md). Добавлен 17 ноября взамен пропущенного выпуска.
 
@@ -169,6 +173,7 @@
 [Full December 16 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-16.md).
 [Full December 18 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-18.md).
 [Full December 21 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-21.md).
+[Full December 23 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-23.md).
 
 ## Как пользоваться
 

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Shipment preview</title></head>
+  <body>
+    <h1>Shipment status preview</h1>
+    <label>Next status
+      <select id="status"><option>Packed</option><option>Dispatched</option><option>Delivered</option></select>
+    </label>
+    <button id="preview">Preview change</button>
+    <button id="apply">Apply change</button>
+    <button id="reset">Reset</button>
+    <h2>Committed shipment</h2><pre id="committed"></pre>
+    <h2>Preview</h2><pre id="preview-output">No preview yet.</pre>
+    <script src="script.js"></script>
+  </body>
+</html>
