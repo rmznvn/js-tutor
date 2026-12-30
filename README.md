@@ -1,6 +1,6 @@
 # JavaScript и React — практика фронтенд-задач
 
-В архиве **133 exercises from 39 releases** covering September 30 — December 28, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 28, 2026**.
+В архиве **137 exercises from 40 releases** covering September 30 — December 30, 2026. Часть упражнений реализована на обеих технологиях. Latest synchronization with the chat releases: **December 30, 2026**.
 
 ## Задачи
 
@@ -151,6 +151,10 @@
 | 2026-12-28 | Localization coverage report | [Javascript/task-77](Javascript/task-77/) | — |
 | 2026-12-28 | Greenhouse sensor simulator | — | [react/task-77](react/task-77/) |
 | 2026-12-28 | Print job page-range planner | — | [react/task-78](react/task-78/) |
+| 2026-12-30 | Parcel scanner microtask batching | [Javascript/task-78](Javascript/task-78/) | — |
+| 2026-12-30 | Daily check-in streak audit | [Javascript/task-79](Javascript/task-79/) | — |
+| 2026-12-30 | Warehouse label entry with focus management | — | [react/task-79](react/task-79/) |
+| 2026-12-30 | Video chapter timeline editor | — | [react/task-80](react/task-80/) |
 
 [Полный выпуск за 16 ноября: условия → подсказки → разбор → код](releases/2026-11-16.md). Добавлен 17 ноября взамен пропущенного выпуска.
 
@@ -184,6 +188,7 @@
 [Full December 23 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-23.md).
 [Full December 25 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-25.md).
 [Full December 28 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-28.md).
+[Full December 30 release: four tasks, conditions → hints → candidate answers → breakdown → code](releases/2026-12-30.md).
 
 ## Как пользоваться
 
